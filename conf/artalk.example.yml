@@ -407,6 +407,10 @@ frontend:
   uaBadge: false
   # Comment sorting
   listSort: true
+  # Show comment count in list header
+  commentCount: false
+  # Show list header
+  listHeader: false
   # Editor real-time preview
   preview: true
   # Flatten mode ["auto", true, false]

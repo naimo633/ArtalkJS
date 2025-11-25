@@ -230,6 +230,8 @@ frontend:
   voteDown: false
   uaBadge: false
   listSort: true
+  commentCount: false
+  listHeader: false
   preview: true
   flatMode: auto
   darkMode: inherit
